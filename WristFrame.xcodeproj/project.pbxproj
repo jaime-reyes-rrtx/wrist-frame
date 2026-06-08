@@ -6,19 +6,130 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7E479ACD3D6A401AB6D3486D /* WristFrame Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 494B6CF58F00409A937292D9 /* WristFrame Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FCB8398E97684868BC7F756B /* WristFrameShareExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = EE799B91920947F18293F4CB /* WristFrameShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8D2C0AE8861C45F7A41055B9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2CD093B2FD6323500F2C3AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 52A0CB1CF12E4F698F5E19BA;
+			remoteInfo = "WristFrame Watch App";
+		};
+		CE7A7B4A8F274DD5AFE4D003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2CD093B2FD6323500F2C3AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE88F31AB09047A589B230EA;
+			remoteInfo = WristFrameShareExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AEE166B3F6A147E795ACF50D /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				7E479ACD3D6A401AB6D3486D /* WristFrame Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F65FAF6E3B0240CBB3224B5D /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FCB8398E97684868BC7F756B /* WristFrameShareExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		494B6CF58F00409A937292D9 /* WristFrame Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WristFrame Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D2CD09432FD6323500F2C3AA /* WristFrame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WristFrame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE799B91920947F18293F4CB /* WristFrameShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WristFrameShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		00BF63A8403F4058A97027B1 /* Exceptions for "WristFrame Watch App" folder in "WristFrame Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 52A0CB1CF12E4F698F5E19BA /* WristFrame Watch App */;
+		};
+		7BA4087669464B969C39D933 /* Exceptions for "WristFrameShareExtension" folder in "WristFrameShareExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CE88F31AB09047A589B230EA /* WristFrameShareExtension */;
+		};
+		94D161EAC11B43608B941C3B /* Exceptions for "WristFrame" folder in "WristFrame" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D2CD09422FD6323500F2C3AA /* WristFrame */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		167CCB2353BA409E8BCEF243 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9A338A2F1A394B428834C08C /* WristFrameShareExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7BA4087669464B969C39D933 /* Exceptions for "WristFrameShareExtension" folder in "WristFrameShareExtension" target */,
+			);
+			path = WristFrameShareExtension;
+			sourceTree = "<group>";
+		};
 		D2CD09452FD6323500F2C3AA /* WristFrame */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				94D161EAC11B43608B941C3B /* Exceptions for "WristFrame" folder in "WristFrame" target */,
+			);
 			path = WristFrame;
+			sourceTree = "<group>";
+		};
+		ED84DD8589CC40E2A0076FEA /* WristFrame Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				00BF63A8403F4058A97027B1 /* Exceptions for "WristFrame Watch App" folder in "WristFrame Watch App" target */,
+			);
+			path = "WristFrame Watch App";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		04734B412F8843D9B2AA9FA1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6DD93E643154E1587ACCD9B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D2CD09402FD6323500F2C3AA /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +144,9 @@
 			isa = PBXGroup;
 			children = (
 				D2CD09452FD6323500F2C3AA /* WristFrame */,
+				167CCB2353BA409E8BCEF243 /* Shared */,
+				9A338A2F1A394B428834C08C /* WristFrameShareExtension */,
+				ED84DD8589CC40E2A0076FEA /* WristFrame Watch App */,
 				D2CD09442FD6323500F2C3AA /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +155,8 @@
 			isa = PBXGroup;
 			children = (
 				D2CD09432FD6323500F2C3AA /* WristFrame.app */,
+				EE799B91920947F18293F4CB /* WristFrameShareExtension.appex */,
+				494B6CF58F00409A937292D9 /* WristFrame Watch App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +164,52 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		52A0CB1CF12E4F698F5E19BA /* WristFrame Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A80E8E5A5A4400DADB36614 /* Build configuration list for PBXNativeTarget "WristFrame Watch App" */;
+			buildPhases = (
+				1E0366CB719242598A956BF3 /* Sources */,
+				B6DD93E643154E1587ACCD9B /* Frameworks */,
+				B30E6EC52B1E47CF808984DA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				167CCB2353BA409E8BCEF243 /* Shared */,
+				ED84DD8589CC40E2A0076FEA /* WristFrame Watch App */,
+			);
+			name = "WristFrame Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WristFrame Watch App";
+			productReference = 494B6CF58F00409A937292D9 /* WristFrame Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CE88F31AB09047A589B230EA /* WristFrameShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA91ADB6FE4C420484CE45B5 /* Build configuration list for PBXNativeTarget "WristFrameShareExtension" */;
+			buildPhases = (
+				E2618166653C49BA8596FE07 /* Sources */,
+				04734B412F8843D9B2AA9FA1 /* Frameworks */,
+				7EC1BF86F23F4AD187741308 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				167CCB2353BA409E8BCEF243 /* Shared */,
+				9A338A2F1A394B428834C08C /* WristFrameShareExtension */,
+			);
+			name = WristFrameShareExtension;
+			packageProductDependencies = (
+			);
+			productName = WristFrameShareExtension;
+			productReference = EE799B91920947F18293F4CB /* WristFrameShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		D2CD09422FD6323500F2C3AA /* WristFrame */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D2CD094E2FD6323500F2C3AA /* Build configuration list for PBXNativeTarget "WristFrame" */;
@@ -55,12 +217,17 @@
 				D2CD093F2FD6323500F2C3AA /* Sources */,
 				D2CD09402FD6323500F2C3AA /* Frameworks */,
 				D2CD09412FD6323500F2C3AA /* Resources */,
+				F65FAF6E3B0240CBB3224B5D /* Embed App Extensions */,
+				AEE166B3F6A147E795ACF50D /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B5DC249179424EE089CBFB0F /* PBXTargetDependency */,
+				EA8288E2D081427095E1EE11 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
+				167CCB2353BA409E8BCEF243 /* Shared */,
 				D2CD09452FD6323500F2C3AA /* WristFrame */,
 			);
 			name = WristFrame;
@@ -80,6 +247,12 @@
 				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
+					52A0CB1CF12E4F698F5E19BA = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					CE88F31AB09047A589B230EA = {
+						CreatedOnToolsVersion = 26.5;
+					};
 					D2CD09422FD6323500F2C3AA = {
 						CreatedOnToolsVersion = 26.5;
 					};
@@ -100,11 +273,27 @@
 			projectRoot = "";
 			targets = (
 				D2CD09422FD6323500F2C3AA /* WristFrame */,
+				CE88F31AB09047A589B230EA /* WristFrameShareExtension */,
+				52A0CB1CF12E4F698F5E19BA /* WristFrame Watch App */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		7EC1BF86F23F4AD187741308 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B30E6EC52B1E47CF808984DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D2CD09412FD6323500F2C3AA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,7 +304,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1E0366CB719242598A956BF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D2CD093F2FD6323500F2C3AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2618166653C49BA8596FE07 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -124,7 +327,144 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		B5DC249179424EE089CBFB0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE88F31AB09047A589B230EA /* WristFrameShareExtension */;
+			targetProxy = CE7A7B4A8F274DD5AFE4D003 /* PBXContainerItemProxy */;
+		};
+		EA8288E2D081427095E1EE11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 52A0CB1CF12E4F698F5E19BA /* WristFrame Watch App */;
+			targetProxy = 8D2C0AE8861C45F7A41055B9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		35C331FB7E4F4A24A5F71077 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WristFrameShareExtension/WristFrameShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72TM6RGCQ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WristFrameShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.sandybrook.WristFrame.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		71286597997945C58786683D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72TM6RGCQ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WristFrame Watch App/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.sandybrook.WristFrame.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Debug;
+		};
+		88D7DF84F2914096AEBB722D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72TM6RGCQ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WristFrame Watch App/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.sandybrook.WristFrame.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.5;
+			};
+			name = Release;
+		};
+		9C2B3A818B874F9785290042 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WristFrameShareExtension/WristFrameShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72TM6RGCQ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WristFrameShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.sandybrook.WristFrame.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		D2CD094C2FD6323500F2C3AA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -251,11 +591,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WristFrame/WristFrame.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 72TM6RGCQ6;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WristFrame/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WristFrame;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,11 +627,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WristFrame/WristFrame.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 72TM6RGCQ6;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WristFrame/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WristFrame;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -313,6 +661,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		2A80E8E5A5A4400DADB36614 /* Build configuration list for PBXNativeTarget "WristFrame Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71286597997945C58786683D /* Debug */,
+				88D7DF84F2914096AEBB722D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		D2CD093E2FD6323500F2C3AA /* Build configuration list for PBXProject "WristFrame" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -327,6 +684,15 @@
 			buildConfigurations = (
 				D2CD094F2FD6323500F2C3AA /* Debug */,
 				D2CD09502FD6323500F2C3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA91ADB6FE4C420484CE45B5 /* Build configuration list for PBXNativeTarget "WristFrameShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35C331FB7E4F4A24A5F71077 /* Debug */,
+				9C2B3A818B874F9785290042 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
